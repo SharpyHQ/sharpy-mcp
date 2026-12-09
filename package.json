@@ -1,8 +1,8 @@
 {
   "name": "@sharpyhq/sharpy-mcp",
-  "version": "0.14.0",
+  "version": "0.16.0",
   "private": true,
-  "description": "Sharpy's local MCP server: starts the helper inside Sharpy for Mac, or lists its tools where the app isn't installed.",
+  "description": "MCP server for Sharpy, the personal AI agent for Mac: Claude Code, Codex, Cursor, Claude and ChatGPT share one Sharpy task list, search what you worked on and read your call notes. Starts the helper inside the app, or lists its tools where Sharpy isn't installed.",
   "license": "MIT",
   "homepage": "https://getsharpy.com/mcp",
   "repository": {
