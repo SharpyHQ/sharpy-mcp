@@ -31,8 +31,10 @@ It knows these tools: Claude Code, Claude, ChatGPT & Codex, Cursor, VS Code, Win
 **Claude Code**
 
 ```sh
-claude mcp add sharpy -- /Applications/Sharpy.app/Contents/Helpers/sharpy-mcp
+claude mcp add --scope user sharpy -- /Applications/Sharpy.app/Contents/Helpers/sharpy-mcp
 ```
+
+`--scope user` makes Sharpy available in every folder you open Claude Code in. Without it Claude Code adds the server to the one folder you ran the command in.
 
 **Claude, Cursor, Windsurf, Gemini CLI, LM Studio and anything else that takes `mcpServers`**: [`examples/mcpServers.json`](examples/mcpServers.json)
 
